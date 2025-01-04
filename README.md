@@ -162,12 +162,12 @@ This project evaluates the performance of **LLaMA** and **Mistral7B** models usi
 
 | **Question** | **Model**    | **BLEU** | **ROUGE-L** |
 |--------------|--------------|----------|-------------|
-| **1**        | LLaMA        | 0.0413   | 0.3000      |
-|              | Mistral7B    | 0.0820   | 0.6667      |
-| **2**        | LLaMA        | 0.1083   | 0.0000      |
-|              | Mistral7B    | 0.0835   | 0.3478      |
-| **3**        | LLaMA        | 0.0390   | 0.0000      |
-|              | Mistral7B    | 0.0159   | 0.0000      |
+| **1**        | LLaMA        | 0.0205   | 0.3000      |
+|              | Mistral7B    | 0.3303   | 0.6667      |
+| **2**        | LLaMA        | 0.0854   | 0.0000      |
+|              | Mistral7B    | 0.1829   | 0.3478      |
+| **3**        | LLaMA        | 0.0295   | 0.0000      |
+|              | Mistral7B    | 0.0086   | 0.0000      |
 
 #### Observations 🔍
 
@@ -191,12 +191,12 @@ For a more relevant evaluation, we chose to adopt the **WSAA metric** (Weighted 
 
 | **Question** | **Model**   | **Final Score** | **Semantic Coherence** | **Domain Coverage** |
 |--------------|-------------|-----------------|------------------------|-------------------|
-| **1**        | LLaMA       | 0.3163          | 0.8001                 | 0.0000            |
+| **1**        | LLaMA       | 0.3788          | 0.8449                 | 0.0000            |
 |              | Mistral7B   | 0.3662          | 0.8205                 | 0.0000            |
-| **2**        | LLaMA       | 0.3225          | 0.8749                 | 0.0000            |
+| **2**        | LLaMA       | 0.3798          | 0.9058                 | 0.0000            |
 |              | Mistral7B   | 0.3461          | 0.8538                 | 0.0000            |
-| **3**        | LLaMA       | 0.3425          | 0.7832                 | 0.2500            |
-|              | Mistral7B   | 0.3900          | 0.9289                 | 0.2500            |
+| **3**        | LLaMA       | 0.5015          | 0.9201                 | 0.5000            |
+|              | Mistral7B   | 0.3900          | 0.9289                 | 0.5000            |
 
 ---
 
