@@ -236,13 +236,3 @@ PYCODE
 ```
 
 Only training records are accepted. Outputs remain unreviewed, inherit their source group/split, and are not merged into training automatically. Review each variant before adding it to the reviewed training file. Calls may incur API charges. This generates data; it does not fine-tune Gemini.
-
-## Security and limitations
-
-Embedded credentials and saved notebook outputs were removed from working files. **Previously committed credentials must still be revoked by their owner.** Local Git history has been rewritten and scanned. Cached GitHub copies, other clones and revocation still require separate verification; see [security cleanup](docs/SECURITY.md). Never commit `.env` files or notebook outputs containing secrets.
-
-The baseline has offline regression tests and CI. Real model quality, dialect coverage, source correctness, and training performance require separate validation on suitable hardware. The small source dataset is insufficient to establish broad Arabic ML expertise.
-
-## Project origins
-
-Source collection used Turing and MyGreatLearning; original datasets, screenshots and media remain in their existing folders. This repository does not establish redistribution permission for scraped source material. See [implementation notes](docs/IMPLEMENTATION.md) for the corrected experiment design.
