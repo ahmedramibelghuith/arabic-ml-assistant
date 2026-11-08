@@ -1,0 +1,17 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m arabic_ml prepare --output /tmp/arabic-ml-data
+      - run: python -m compileall -q arabic_ml
+      - run: python tools/check_repository.py
+      - run: python tools/check_history.py

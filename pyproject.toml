@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-ml-qa"
+version = "0.1.0"
+description = "Auditable Arabic machine learning QA baseline"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+arabic-ml = "arabic_ml.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["arabic_ml*"]

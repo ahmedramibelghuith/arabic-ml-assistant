@@ -1,0 +1,8 @@
+# Optional ML environment. Install in a dedicated Python 3.11 virtualenv.
+torch==2.6.0
+transformers==4.49.0
+datasets==3.3.2
+accelerate==1.4.0
+sentencepiece==0.2.0
+numpy==1.26.4
+protobuf==5.29.3
